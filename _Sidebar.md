@@ -1,6 +1,6 @@
 ### Basics
 
-* [Mod Overview](https://github.com/ChrisAdderley/NearFutureElectrical/wiki/Overview)
+* [Mod Overview](https://github.com/ChrisAdderley/NearFutureElectrical/wiki/Home)
 * [Compatibility and Issues](https://github.com/ChrisAdderley/NearFutureElectrical/wiki/Compatibility-and-Issues)
 
 ### Gameplay Concepts
