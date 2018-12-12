@@ -1,4 +1,4 @@
-Near Future Electrical is a mod for Kerbal Space Program that exists to provide additional options for electrical power management into the game. It is well-balanced for use in stock games or paired with synergistic mods like [Near Future Propulsion]() and any other mod that has parts that need a lot of electricity
+Near Future Electrical is a mod for Kerbal Space Program that exists to provide additional options for electrical power management into the game. It is well-balanced for use in stock games or paired with synergistic mods like [Near Future Propulsion](https://github.com/ChrisAdderley/NearFuturePropulsion) and any other mod that has parts that need a lot of electricity
 
 # Core Features
 
@@ -14,5 +14,5 @@ Near Future Electrical is a mod for Kerbal Space Program that exists to provide 
 
 # Useful Companion Mods
 
-* **[Near Future Propulsion]()**: Adds powerful electric engines that consume a lot of energy
-* **[Heat Control]()**: Adds more radiator options for cooling reactors
+* **[Near Future Propulsion](https://github.com/ChrisAdderley/NearFuturePropulsion)**: Adds powerful electric engines that consume a lot of energy
+* **[Heat Control](https://github.com/ChrisAdderley/HeatControl)**: Adds more radiator options for cooling reactors
